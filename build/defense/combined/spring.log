@@ -1,0 +1,30 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.8)
+
+2026-12-06T15:03:19.656+03:00  INFO 84363 --- [           main] bank.MaxBank                             : Starting MaxBank using Java 21.0.13.1 with PID 84363 (/Users/danilovfa/Work/Personal/max-bank/build/install/max-bank/lib/max-bank.jar started by danilovfa in /Users/danilovfa/Work/Personal/max-bank)
+2026-12-06T15:03:19.658+03:00  INFO 84363 --- [           main] bank.MaxBank                             : No active profile set, falling back to 1 default profile: "default"
+2026-12-06T15:03:20.052+03:00  INFO 84363 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 51565 (http)
+2026-12-06T15:03:20.058+03:00  INFO 84363 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-06T15:03:20.058+03:00  INFO 84363 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.49]
+2026-12-06T15:03:20.075+03:00  INFO 84363 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-06T15:03:20.076+03:00  INFO 84363 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 390 ms
+2026-12-06T15:03:20.112+03:00  INFO 84363 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-06T15:03:20.168+03:00  INFO 84363 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:maxbank user=SA
+2026-12-06T15:03:20.169+03:00  INFO 84363 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-06T15:03:20.278+03:00  INFO 84363 --- [           main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page: class path resource [static/index.html]
+2026-12-06T15:03:20.403+03:00  INFO 84363 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 51565 (http) with context path '/'
+2026-12-06T15:03:20.409+03:00  INFO 84363 --- [           main] bank.MaxBank                             : Started MaxBank in 0.93 seconds (process running for 1.129)
+2026-12-06T15:03:20.532+03:00  INFO 84363 --- [.1-51565-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-06T15:03:20.533+03:00  INFO 84363 --- [.1-51565-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-06T15:03:20.533+03:00  INFO 84363 --- [.1-51565-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-12-06T15:03:34.436+03:00  INFO 84363 --- [ionShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-06T15:03:34.442+03:00  INFO 84363 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-12-06T15:03:34.444+03:00  INFO 84363 --- [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-06T15:03:34.447+03:00  INFO 84363 --- [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.

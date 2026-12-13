@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="bank.BankTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-06T12:05:39.311Z" hostname="Fyodors-MacBook-Pro.local" time="1.869">
+  <properties/>
+  <testcase name="restDefenseWithDirectH2Checks()" classname="bank.BankTest" time="0.588"/>
+  <testcase name="annuityRoundingAndCalendarAnchors()" classname="bank.BankTest" time="0.002"/>
+  <testcase name="concurrentDayCloseIsAtomicAndAccountNumbersValidate()" classname="bank.BankTest" time="0.07"/>
+  <system-out><![CDATA[15:05:39.366 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [bank.BankTest]: BankTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+15:05:39.424 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration bank.MaxBank for test class bank.BankTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.8)
+
+2026-12-06T15:05:39.579+03:00  INFO 85289 --- [    Test worker] bank.BankTest                            : Starting BankTest using Java 21.0.13.1 with PID 85289 (started by danilovfa in /Users/danilovfa/Work/Personal/max-bank)
+2026-12-06T15:05:39.580+03:00  INFO 85289 --- [    Test worker] bank.BankTest                            : No active profile set, falling back to 1 default profile: "default"
+2026-12-06T15:05:39.943+03:00  INFO 85289 --- [    Test worker] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 0 (http)
+2026-12-06T15:05:39.949+03:00  INFO 85289 --- [    Test worker] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-06T15:05:39.949+03:00  INFO 85289 --- [    Test worker] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.49]
+2026-12-06T15:05:39.971+03:00  INFO 85289 --- [    Test worker] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-06T15:05:39.971+03:00  INFO 85289 --- [    Test worker] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 386 ms
+2026-12-06T15:05:40.007+03:00  INFO 85289 --- [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-06T15:05:40.095+03:00  INFO 85289 --- [    Test worker] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:maxbank user=SA
+2026-12-06T15:05:40.096+03:00  INFO 85289 --- [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-06T15:05:40.206+03:00  INFO 85289 --- [    Test worker] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page: class path resource [static/index.html]
+2026-12-06T15:05:40.469+03:00  INFO 85289 --- [    Test worker] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 52069 (http) with context path '/'
+2026-12-06T15:05:40.479+03:00  INFO 85289 --- [    Test worker] bank.BankTest                            : Started BankTest in 1.002 seconds (process running for 1.489)
+2026-12-06T15:05:40.926+03:00  INFO 85289 --- [1-auto-1-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-06T15:05:40.926+03:00  INFO 85289 --- [1-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-06T15:05:40.927+03:00  INFO 85289 --- [1-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+]]></system-out>
+  <system-err><![CDATA[Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+WARNING: A Java agent has been loaded dynamically (/Users/danilovfa/.gradle/caches/modules-2/files-2.1/net.bytebuddy/byte-buddy-agent/1.17.8/f09415827a71be7ed621c7bd02550678f28bc81c/byte-buddy-agent-1.17.8.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+]]></system-err>
+</testsuite>

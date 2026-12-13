@@ -1,0 +1,30 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.8)
+
+2026-12-06T15:05:02.304+03:00  INFO 85071 --- [           main] bank.MaxBank                             : Starting MaxBank using Java 21.0.13.1 with PID 85071 (/Users/danilovfa/Work/Personal/max-bank/build/install/max-bank/lib/max-bank.jar started by danilovfa in /Users/danilovfa/Work/Personal/max-bank)
+2026-12-06T15:05:02.305+03:00  INFO 85071 --- [           main] bank.MaxBank                             : The following 1 profile is active: "bank-service"
+2026-12-06T15:05:02.640+03:00  INFO 85071 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 18670 (http)
+2026-12-06T15:05:02.645+03:00  INFO 85071 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-06T15:05:02.646+03:00  INFO 85071 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.49]
+2026-12-06T15:05:02.660+03:00  INFO 85071 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-06T15:05:02.661+03:00  INFO 85071 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 340 ms
+2026-12-06T15:05:02.811+03:00  INFO 85071 --- [           main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page: class path resource [static/index.html]
+2026-12-06T15:05:02.907+03:00  INFO 85071 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 18670 (http) with context path '/'
+2026-12-06T15:05:02.910+03:00  INFO 85071 --- [           main] bank.MaxBank                             : Started MaxBank in 0.78 seconds (process running for 0.885)
+2026-12-06T15:05:02.913+03:00  INFO 85071 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-06T15:05:02.943+03:00  INFO 85071 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:tcp://127.0.0.1:18672/mem:maxbank user=SA
+2026-12-06T15:05:02.943+03:00  INFO 85071 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-06T15:05:02.961+03:00  INFO 85071 --- [.1-18670-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-06T15:05:02.961+03:00  INFO 85071 --- [.1-18670-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-06T15:05:02.961+03:00  INFO 85071 --- [.1-18670-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-12-06T15:05:07.478+03:00  INFO 85071 --- [ionShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-06T15:05:07.479+03:00  INFO 85071 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-12-06T15:05:07.481+03:00  INFO 85071 --- [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-06T15:05:07.484+03:00  INFO 85071 --- [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.

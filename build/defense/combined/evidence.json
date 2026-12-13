@@ -1,0 +1,3345 @@
+{
+  "dataset": "combined",
+  "opening": 100000000000,
+  "customerChecks": [
+    "Five records entered in browser, including student",
+    "Required-only records saved",
+    "Sorted list"
+  ],
+  "six": {
+    "date": "2026-01-01",
+    "accounts": [
+      {
+        "num": "1010000000015",
+        "code": "1010",
+        "title": "Bank cash",
+        "currency": "BYN",
+        "nature": "Active",
+        "chart_title": "Bank cash",
+        "debit": "100000007300.00",
+        "credit": 0,
+        "balance": "100000007300.00",
+        "available": null
+      },
+      {
+        "num": "3404000000034",
+        "code": "3404",
+        "title": "Печерский Максим Дмитриевич",
+        "currency": "BYN",
+        "nature": "Passive",
+        "chart_title": "Retail demand deposits",
+        "debit": "3650.00",
+        "credit": "3650.00",
+        "balance": "0.00",
+        "available": null
+      },
+      {
+        "num": "3414000000057",
+        "code": "3414",
+        "title": "Печерский Максим Дмитриевич",
+        "currency": "BYN",
+        "nature": "Passive",
+        "chart_title": "Retail term deposits",
+        "debit": "3650.00",
+        "credit": "3650.00",
+        "balance": "0.00",
+        "available": null
+      },
+      {
+        "num": "3470000000046",
+        "code": "3470",
+        "title": "Печерский Максим Дмитриевич",
+        "currency": "BYN",
+        "nature": "Passive",
+        "chart_title": "Interest on demand deposits",
+        "debit": 0,
+        "credit": 0,
+        "balance": 0,
+        "available": null
+      },
+      {
+        "num": "3471000000067",
+        "code": "3471",
+        "title": "Печерский Максим Дмитриевич",
+        "currency": "BYN",
+        "nature": "Passive",
+        "chart_title": "Interest on term deposits",
+        "debit": 0,
+        "credit": 0,
+        "balance": 0,
+        "available": null
+      },
+      {
+        "num": "7327000000025",
+        "code": "7327",
+        "title": "Bank development fund",
+        "currency": "BYN",
+        "nature": "Passive",
+        "chart_title": "Bank development fund",
+        "debit": 0,
+        "credit": "100000007300.00",
+        "balance": "100000007300.00",
+        "available": null
+      }
+    ],
+    "dataset": "combined",
+    "journal": [
+      {
+        "id": 1,
+        "booked": "2026-01-01",
+        "ref": null,
+        "event": "OPENING",
+        "dr": "1010000000015",
+        "cr": "7327000000025",
+        "amount": "100000000000.00"
+      },
+      {
+        "id": 2,
+        "booked": "2026-01-01",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_CASH",
+        "dr": "1010000000015",
+        "cr": "3404000000034",
+        "amount": "3650.00"
+      },
+      {
+        "id": 3,
+        "booked": "2026-01-01",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_TO_FUND",
+        "dr": "3404000000034",
+        "cr": "7327000000025",
+        "amount": "3650.00"
+      },
+      {
+        "id": 4,
+        "booked": "2026-01-01",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_CASH",
+        "dr": "1010000000015",
+        "cr": "3414000000057",
+        "amount": "3650.00"
+      },
+      {
+        "id": 5,
+        "booked": "2026-01-01",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_TO_FUND",
+        "dr": "3414000000057",
+        "cr": "7327000000025",
+        "amount": "3650.00"
+      }
+    ]
+  },
+  "ten": {
+    "date": "2026-01-01",
+    "accounts": [
+      {
+        "num": "1010000000015",
+        "code": "1010",
+        "title": "Bank cash",
+        "currency": "BYN",
+        "nature": "Active",
+        "chart_title": "Bank cash",
+        "debit": "100000007300.00",
+        "credit": "1200.00",
+        "balance": "100000006100.00",
+        "available": null
+      },
+      {
+        "num": "2400000000075",
+        "code": "2400",
+        "title": "Печерский Максим Дмитриевич",
+        "currency": "BYN",
+        "nature": "Active",
+        "chart_title": "Retail loan principal",
+        "debit": 0,
+        "credit": "1200.00",
+        "balance": "-1200.00",
+        "available": "1200.00"
+      },
+      {
+        "num": "2400000000099",
+        "code": "2400",
+        "title": "Печерский Максим Дмитриевич",
+        "currency": "BYN",
+        "nature": "Active",
+        "chart_title": "Retail loan principal",
+        "debit": "1200.00",
+        "credit": "1200.00",
+        "balance": "0.00",
+        "available": "0.00"
+      },
+      {
+        "num": "2470000000085",
+        "code": "2470",
+        "title": "Печерский Максим Дмитриевич",
+        "currency": "BYN",
+        "nature": "Active",
+        "chart_title": "Interest on retail loans",
+        "debit": 0,
+        "credit": 0,
+        "balance": 0,
+        "available": null
+      },
+      {
+        "num": "2470000000108",
+        "code": "2470",
+        "title": "Печерский Максим Дмитриевич",
+        "currency": "BYN",
+        "nature": "Active",
+        "chart_title": "Interest on retail loans",
+        "debit": 0,
+        "credit": 0,
+        "balance": 0,
+        "available": null
+      },
+      {
+        "num": "3404000000034",
+        "code": "3404",
+        "title": "Печерский Максим Дмитриевич",
+        "currency": "BYN",
+        "nature": "Passive",
+        "chart_title": "Retail demand deposits",
+        "debit": "3650.00",
+        "credit": "3650.00",
+        "balance": "0.00",
+        "available": null
+      },
+      {
+        "num": "3414000000057",
+        "code": "3414",
+        "title": "Печерский Максим Дмитриевич",
+        "currency": "BYN",
+        "nature": "Passive",
+        "chart_title": "Retail term deposits",
+        "debit": "3650.00",
+        "credit": "3650.00",
+        "balance": "0.00",
+        "available": null
+      },
+      {
+        "num": "3470000000046",
+        "code": "3470",
+        "title": "Печерский Максим Дмитриевич",
+        "currency": "BYN",
+        "nature": "Passive",
+        "chart_title": "Interest on demand deposits",
+        "debit": 0,
+        "credit": 0,
+        "balance": 0,
+        "available": null
+      },
+      {
+        "num": "3471000000067",
+        "code": "3471",
+        "title": "Печерский Максим Дмитриевич",
+        "currency": "BYN",
+        "nature": "Passive",
+        "chart_title": "Interest on term deposits",
+        "debit": 0,
+        "credit": 0,
+        "balance": 0,
+        "available": null
+      },
+      {
+        "num": "7327000000025",
+        "code": "7327",
+        "title": "Bank development fund",
+        "currency": "BYN",
+        "nature": "Passive",
+        "chart_title": "Bank development fund",
+        "debit": "2400.00",
+        "credit": "100000007300.00",
+        "balance": "100000004900.00",
+        "available": null
+      }
+    ],
+    "dataset": "combined",
+    "journal": [
+      {
+        "id": 1,
+        "booked": "2026-01-01",
+        "ref": null,
+        "event": "OPENING",
+        "dr": "1010000000015",
+        "cr": "7327000000025",
+        "amount": "100000000000.00"
+      },
+      {
+        "id": 2,
+        "booked": "2026-01-01",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_CASH",
+        "dr": "1010000000015",
+        "cr": "3404000000034",
+        "amount": "3650.00"
+      },
+      {
+        "id": 3,
+        "booked": "2026-01-01",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_TO_FUND",
+        "dr": "3404000000034",
+        "cr": "7327000000025",
+        "amount": "3650.00"
+      },
+      {
+        "id": 4,
+        "booked": "2026-01-01",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_CASH",
+        "dr": "1010000000015",
+        "cr": "3414000000057",
+        "amount": "3650.00"
+      },
+      {
+        "id": 5,
+        "booked": "2026-01-01",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_TO_FUND",
+        "dr": "3414000000057",
+        "cr": "7327000000025",
+        "amount": "3650.00"
+      },
+      {
+        "id": 6,
+        "booked": "2026-01-01",
+        "ref": "L-ANN",
+        "event": "LOAN_ALLOCATION",
+        "dr": "7327000000025",
+        "cr": "2400000000075",
+        "amount": "1200.00"
+      },
+      {
+        "id": 7,
+        "booked": "2026-01-01",
+        "ref": "L-END",
+        "event": "LOAN_ALLOCATION",
+        "dr": "7327000000025",
+        "cr": "2400000000099",
+        "amount": "1200.00"
+      },
+      {
+        "id": 8,
+        "booked": "2026-01-01",
+        "ref": "L-END",
+        "event": "CASH_DISBURSEMENT",
+        "dr": "2400000000099",
+        "cr": "1010000000015",
+        "amount": "1200.00"
+      }
+    ]
+  },
+  "schedules": {
+    "L-ANN": [
+      {
+        "ref": "L-ANN",
+        "due": "2026-02-01",
+        "opening": "1200.00",
+        "interest": "12.00",
+        "principal": "396.03",
+        "payment": "408.03",
+        "remaining": "803.97",
+        "paid": false
+      },
+      {
+        "ref": "L-ANN",
+        "due": "2026-03-01",
+        "opening": "803.97",
+        "interest": "8.04",
+        "principal": "399.99",
+        "payment": "408.03",
+        "remaining": "403.98",
+        "paid": false
+      },
+      {
+        "ref": "L-ANN",
+        "due": "2026-04-01",
+        "opening": "403.98",
+        "interest": "4.04",
+        "principal": "403.98",
+        "payment": "408.02",
+        "remaining": "0.00",
+        "paid": false
+      }
+    ],
+    "L-END": [
+      {
+        "ref": "L-END",
+        "due": "2026-02-01",
+        "opening": "1200.00",
+        "interest": "18.00",
+        "principal": "0.00",
+        "payment": "18.00",
+        "remaining": "1200.00",
+        "paid": false
+      },
+      {
+        "ref": "L-END",
+        "due": "2026-03-01",
+        "opening": "1200.00",
+        "interest": "18.00",
+        "principal": "0.00",
+        "payment": "18.00",
+        "remaining": "1200.00",
+        "paid": false
+      },
+      {
+        "ref": "L-END",
+        "due": "2026-04-01",
+        "opening": "1200.00",
+        "interest": "18.00",
+        "principal": "1200.00",
+        "payment": "1218.00",
+        "remaining": "0.00",
+        "paid": false
+      }
+    ]
+  },
+  "atm": {
+    "receipt": "Cash withdrawal\nAccount\n2400000000075\nContract\nL-ANN\nDate\n2026-01-01\nCard\n•••• 0075\nCash issued\n75.00 BYN\nAvailable balance\n1,125.00 BYN\nPrint receipt",
+    "journal": {
+      "id": 9,
+      "booked": "2026-01-01",
+      "ref": "L-ANN",
+      "event": "ATM_WITHDRAWAL",
+      "dr": "2400000000075",
+      "cr": "1010000000015",
+      "amount": "75.00"
+    },
+    "account": {
+      "num": "2400000000075",
+      "code": "2400",
+      "title": "Печерский Максим Дмитриевич",
+      "currency": "BYN",
+      "nature": "Active",
+      "chart_title": "Retail loan principal",
+      "debit": "75.00",
+      "credit": "1200.00",
+      "balance": "-1125.00",
+      "available": "1125.00"
+    }
+  },
+  "monthly": {
+    "date": "2026-02-01",
+    "accounts": [
+      {
+        "num": "1010000000015",
+        "code": "1010",
+        "title": "Bank cash",
+        "currency": "BYN",
+        "nature": "Active",
+        "chart_title": "Bank cash",
+        "debit": "100000007726.03",
+        "credit": "1276.55",
+        "balance": "100000006449.48",
+        "available": null
+      },
+      {
+        "num": "2400000000075",
+        "code": "2400",
+        "title": "Печерский Максим Дмитриевич",
+        "currency": "BYN",
+        "nature": "Active",
+        "chart_title": "Retail loan principal",
+        "debit": "471.03",
+        "credit": "1596.03",
+        "balance": "-1125.00",
+        "available": "1125.00"
+      },
+      {
+        "num": "2400000000099",
+        "code": "2400",
+        "title": "Печерский Максим Дмитриевич",
+        "currency": "BYN",
+        "nature": "Active",
+        "chart_title": "Retail loan principal",
+        "debit": "1200.00",
+        "credit": "1200.00",
+        "balance": "0.00",
+        "available": "0.00"
+      },
+      {
+        "num": "2470000000085",
+        "code": "2470",
+        "title": "Печерский Максим Дмитриевич",
+        "currency": "BYN",
+        "nature": "Active",
+        "chart_title": "Interest on retail loans",
+        "debit": "12.00",
+        "credit": "12.00",
+        "balance": "0.00",
+        "available": null
+      },
+      {
+        "num": "2470000000108",
+        "code": "2470",
+        "title": "Печерский Максим Дмитриевич",
+        "currency": "BYN",
+        "nature": "Active",
+        "chart_title": "Interest on retail loans",
+        "debit": "18.00",
+        "credit": "18.00",
+        "balance": "0.00",
+        "available": null
+      },
+      {
+        "num": "3404000000034",
+        "code": "3404",
+        "title": "Печерский Максим Дмитриевич",
+        "currency": "BYN",
+        "nature": "Passive",
+        "chart_title": "Retail demand deposits",
+        "debit": "3650.00",
+        "credit": "3650.00",
+        "balance": "0.00",
+        "available": null
+      },
+      {
+        "num": "3414000000057",
+        "code": "3414",
+        "title": "Печерский Максим Дмитриевич",
+        "currency": "BYN",
+        "nature": "Passive",
+        "chart_title": "Retail term deposits",
+        "debit": "3650.00",
+        "credit": "3650.00",
+        "balance": "0.00",
+        "available": null
+      },
+      {
+        "num": "3470000000046",
+        "code": "3470",
+        "title": "Печерский Максим Дмитриевич",
+        "currency": "BYN",
+        "nature": "Passive",
+        "chart_title": "Interest on demand deposits",
+        "debit": "1.55",
+        "credit": "1.55",
+        "balance": "0.00",
+        "available": null
+      },
+      {
+        "num": "3471000000067",
+        "code": "3471",
+        "title": "Печерский Максим Дмитриевич",
+        "currency": "BYN",
+        "nature": "Passive",
+        "chart_title": "Interest on term deposits",
+        "debit": 0,
+        "credit": "20.15",
+        "balance": "20.15",
+        "available": null
+      },
+      {
+        "num": "7327000000025",
+        "code": "7327",
+        "title": "Bank development fund",
+        "currency": "BYN",
+        "nature": "Passive",
+        "chart_title": "Bank development fund",
+        "debit": "2421.70",
+        "credit": "100000007726.03",
+        "balance": "100000005304.33",
+        "available": null
+      }
+    ],
+    "dataset": "combined",
+    "journal": [
+      {
+        "id": 1,
+        "booked": "2026-01-01",
+        "ref": null,
+        "event": "OPENING",
+        "dr": "1010000000015",
+        "cr": "7327000000025",
+        "amount": "100000000000.00"
+      },
+      {
+        "id": 2,
+        "booked": "2026-01-01",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_CASH",
+        "dr": "1010000000015",
+        "cr": "3404000000034",
+        "amount": "3650.00"
+      },
+      {
+        "id": 3,
+        "booked": "2026-01-01",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_TO_FUND",
+        "dr": "3404000000034",
+        "cr": "7327000000025",
+        "amount": "3650.00"
+      },
+      {
+        "id": 4,
+        "booked": "2026-01-01",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_CASH",
+        "dr": "1010000000015",
+        "cr": "3414000000057",
+        "amount": "3650.00"
+      },
+      {
+        "id": 5,
+        "booked": "2026-01-01",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_TO_FUND",
+        "dr": "3414000000057",
+        "cr": "7327000000025",
+        "amount": "3650.00"
+      },
+      {
+        "id": 6,
+        "booked": "2026-01-01",
+        "ref": "L-ANN",
+        "event": "LOAN_ALLOCATION",
+        "dr": "7327000000025",
+        "cr": "2400000000075",
+        "amount": "1200.00"
+      },
+      {
+        "id": 7,
+        "booked": "2026-01-01",
+        "ref": "L-END",
+        "event": "LOAN_ALLOCATION",
+        "dr": "7327000000025",
+        "cr": "2400000000099",
+        "amount": "1200.00"
+      },
+      {
+        "id": 8,
+        "booked": "2026-01-01",
+        "ref": "L-END",
+        "event": "CASH_DISBURSEMENT",
+        "dr": "2400000000099",
+        "cr": "1010000000015",
+        "amount": "1200.00"
+      },
+      {
+        "id": 9,
+        "booked": "2026-01-01",
+        "ref": "L-ANN",
+        "event": "ATM_WITHDRAWAL",
+        "dr": "2400000000075",
+        "cr": "1010000000015",
+        "amount": "75.00"
+      },
+      {
+        "id": 10,
+        "booked": "2026-01-02",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 11,
+        "booked": "2026-01-02",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 12,
+        "booked": "2026-01-03",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 13,
+        "booked": "2026-01-03",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 14,
+        "booked": "2026-01-04",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 15,
+        "booked": "2026-01-04",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 16,
+        "booked": "2026-01-05",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 17,
+        "booked": "2026-01-05",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 18,
+        "booked": "2026-01-06",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 19,
+        "booked": "2026-01-06",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 20,
+        "booked": "2026-01-07",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 21,
+        "booked": "2026-01-07",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 22,
+        "booked": "2026-01-08",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 23,
+        "booked": "2026-01-08",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 24,
+        "booked": "2026-01-09",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 25,
+        "booked": "2026-01-09",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 26,
+        "booked": "2026-01-10",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 27,
+        "booked": "2026-01-10",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 28,
+        "booked": "2026-01-11",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 29,
+        "booked": "2026-01-11",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 30,
+        "booked": "2026-01-12",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 31,
+        "booked": "2026-01-12",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 32,
+        "booked": "2026-01-13",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 33,
+        "booked": "2026-01-13",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 34,
+        "booked": "2026-01-14",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 35,
+        "booked": "2026-01-14",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 36,
+        "booked": "2026-01-15",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 37,
+        "booked": "2026-01-15",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 38,
+        "booked": "2026-01-16",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 39,
+        "booked": "2026-01-16",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 40,
+        "booked": "2026-01-17",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 41,
+        "booked": "2026-01-17",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 42,
+        "booked": "2026-01-18",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 43,
+        "booked": "2026-01-18",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 44,
+        "booked": "2026-01-19",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 45,
+        "booked": "2026-01-19",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 46,
+        "booked": "2026-01-20",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 47,
+        "booked": "2026-01-20",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 48,
+        "booked": "2026-01-21",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 49,
+        "booked": "2026-01-21",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 50,
+        "booked": "2026-01-22",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 51,
+        "booked": "2026-01-22",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 52,
+        "booked": "2026-01-23",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 53,
+        "booked": "2026-01-23",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 54,
+        "booked": "2026-01-24",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 55,
+        "booked": "2026-01-24",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 56,
+        "booked": "2026-01-25",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 57,
+        "booked": "2026-01-25",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 58,
+        "booked": "2026-01-26",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 59,
+        "booked": "2026-01-26",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 60,
+        "booked": "2026-01-27",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 61,
+        "booked": "2026-01-27",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 62,
+        "booked": "2026-01-28",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 63,
+        "booked": "2026-01-28",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 64,
+        "booked": "2026-01-29",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 65,
+        "booked": "2026-01-29",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 66,
+        "booked": "2026-01-30",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 67,
+        "booked": "2026-01-30",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 68,
+        "booked": "2026-01-31",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 69,
+        "booked": "2026-01-31",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 70,
+        "booked": "2026-02-01",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 71,
+        "booked": "2026-02-01",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_INTEREST_PAID",
+        "dr": "3470000000046",
+        "cr": "1010000000015",
+        "amount": "1.55"
+      },
+      {
+        "id": 72,
+        "booked": "2026-02-01",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 73,
+        "booked": "2026-02-01",
+        "ref": "L-ANN",
+        "event": "LOAN_INTEREST_DUE",
+        "dr": "2470000000085",
+        "cr": "7327000000025",
+        "amount": "12.00"
+      },
+      {
+        "id": 74,
+        "booked": "2026-02-01",
+        "ref": "L-ANN",
+        "event": "LOAN_INTEREST_PAID",
+        "dr": "1010000000015",
+        "cr": "2470000000085",
+        "amount": "12.00"
+      },
+      {
+        "id": 75,
+        "booked": "2026-02-01",
+        "ref": "L-ANN",
+        "event": "LOAN_PRINCIPAL_PAID",
+        "dr": "1010000000015",
+        "cr": "2400000000075",
+        "amount": "396.03"
+      },
+      {
+        "id": 76,
+        "booked": "2026-02-01",
+        "ref": "L-ANN",
+        "event": "LOAN_PRINCIPAL_TO_FUND",
+        "dr": "2400000000075",
+        "cr": "7327000000025",
+        "amount": "396.03"
+      },
+      {
+        "id": 77,
+        "booked": "2026-02-01",
+        "ref": "L-END",
+        "event": "LOAN_INTEREST_DUE",
+        "dr": "2470000000108",
+        "cr": "7327000000025",
+        "amount": "18.00"
+      },
+      {
+        "id": 78,
+        "booked": "2026-02-01",
+        "ref": "L-END",
+        "event": "LOAN_INTEREST_PAID",
+        "dr": "1010000000015",
+        "cr": "2470000000108",
+        "amount": "18.00"
+      }
+    ]
+  },
+  "final": {
+    "date": "2026-04-01",
+    "accounts": [
+      {
+        "num": "1010000000015",
+        "code": "1010",
+        "title": "Bank cash",
+        "currency": "BYN",
+        "nature": "Active",
+        "chart_title": "Bank cash",
+        "debit": "100000009778.08",
+        "credit": "9763.00",
+        "balance": "100000000015.08",
+        "available": null
+      },
+      {
+        "num": "2400000000075",
+        "code": "2400",
+        "title": "Печерский Максим Дмитриевич",
+        "currency": "BYN",
+        "nature": "Active",
+        "chart_title": "Retail loan principal",
+        "debit": "2400.00",
+        "credit": "2400.00",
+        "balance": "0.00",
+        "available": "0.00"
+      },
+      {
+        "num": "2400000000099",
+        "code": "2400",
+        "title": "Печерский Максим Дмитриевич",
+        "currency": "BYN",
+        "nature": "Active",
+        "chart_title": "Retail loan principal",
+        "debit": "2400.00",
+        "credit": "2400.00",
+        "balance": "0.00",
+        "available": "0.00"
+      },
+      {
+        "num": "2470000000085",
+        "code": "2470",
+        "title": "Печерский Максим Дмитриевич",
+        "currency": "BYN",
+        "nature": "Active",
+        "chart_title": "Interest on retail loans",
+        "debit": "24.08",
+        "credit": "24.08",
+        "balance": "0.00",
+        "available": null
+      },
+      {
+        "num": "2470000000108",
+        "code": "2470",
+        "title": "Печерский Максим Дмитриевич",
+        "currency": "BYN",
+        "nature": "Active",
+        "chart_title": "Interest on retail loans",
+        "debit": "54.00",
+        "credit": "54.00",
+        "balance": "0.00",
+        "available": null
+      },
+      {
+        "num": "3404000000034",
+        "code": "3404",
+        "title": "Печерский Максим Дмитриевич",
+        "currency": "BYN",
+        "nature": "Passive",
+        "chart_title": "Retail demand deposits",
+        "debit": "7300.00",
+        "credit": "7300.00",
+        "balance": "0.00",
+        "available": null
+      },
+      {
+        "num": "3414000000057",
+        "code": "3414",
+        "title": "Печерский Максим Дмитриевич",
+        "currency": "BYN",
+        "nature": "Passive",
+        "chart_title": "Retail term deposits",
+        "debit": "7300.00",
+        "credit": "7300.00",
+        "balance": "0.00",
+        "available": null
+      },
+      {
+        "num": "3470000000046",
+        "code": "3470",
+        "title": "Печерский Максим Дмитриевич",
+        "currency": "BYN",
+        "nature": "Passive",
+        "chart_title": "Interest on demand deposits",
+        "debit": "4.50",
+        "credit": "4.50",
+        "balance": "0.00",
+        "available": null
+      },
+      {
+        "num": "3471000000067",
+        "code": "3471",
+        "title": "Печерский Максим Дмитриевич",
+        "currency": "BYN",
+        "nature": "Passive",
+        "chart_title": "Interest on term deposits",
+        "debit": "58.50",
+        "credit": "58.50",
+        "balance": "0.00",
+        "available": null
+      },
+      {
+        "num": "7327000000025",
+        "code": "7327",
+        "title": "Bank development fund",
+        "currency": "BYN",
+        "nature": "Passive",
+        "chart_title": "Bank development fund",
+        "debit": "9763.00",
+        "credit": "100000009778.08",
+        "balance": "100000000015.08",
+        "available": null
+      }
+    ],
+    "dataset": "combined",
+    "journal": [
+      {
+        "id": 1,
+        "booked": "2026-01-01",
+        "ref": null,
+        "event": "OPENING",
+        "dr": "1010000000015",
+        "cr": "7327000000025",
+        "amount": "100000000000.00"
+      },
+      {
+        "id": 2,
+        "booked": "2026-01-01",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_CASH",
+        "dr": "1010000000015",
+        "cr": "3404000000034",
+        "amount": "3650.00"
+      },
+      {
+        "id": 3,
+        "booked": "2026-01-01",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_TO_FUND",
+        "dr": "3404000000034",
+        "cr": "7327000000025",
+        "amount": "3650.00"
+      },
+      {
+        "id": 4,
+        "booked": "2026-01-01",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_CASH",
+        "dr": "1010000000015",
+        "cr": "3414000000057",
+        "amount": "3650.00"
+      },
+      {
+        "id": 5,
+        "booked": "2026-01-01",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_TO_FUND",
+        "dr": "3414000000057",
+        "cr": "7327000000025",
+        "amount": "3650.00"
+      },
+      {
+        "id": 6,
+        "booked": "2026-01-01",
+        "ref": "L-ANN",
+        "event": "LOAN_ALLOCATION",
+        "dr": "7327000000025",
+        "cr": "2400000000075",
+        "amount": "1200.00"
+      },
+      {
+        "id": 7,
+        "booked": "2026-01-01",
+        "ref": "L-END",
+        "event": "LOAN_ALLOCATION",
+        "dr": "7327000000025",
+        "cr": "2400000000099",
+        "amount": "1200.00"
+      },
+      {
+        "id": 8,
+        "booked": "2026-01-01",
+        "ref": "L-END",
+        "event": "CASH_DISBURSEMENT",
+        "dr": "2400000000099",
+        "cr": "1010000000015",
+        "amount": "1200.00"
+      },
+      {
+        "id": 9,
+        "booked": "2026-01-01",
+        "ref": "L-ANN",
+        "event": "ATM_WITHDRAWAL",
+        "dr": "2400000000075",
+        "cr": "1010000000015",
+        "amount": "75.00"
+      },
+      {
+        "id": 10,
+        "booked": "2026-01-02",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 11,
+        "booked": "2026-01-02",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 12,
+        "booked": "2026-01-03",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 13,
+        "booked": "2026-01-03",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 14,
+        "booked": "2026-01-04",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 15,
+        "booked": "2026-01-04",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 16,
+        "booked": "2026-01-05",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 17,
+        "booked": "2026-01-05",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 18,
+        "booked": "2026-01-06",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 19,
+        "booked": "2026-01-06",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 20,
+        "booked": "2026-01-07",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 21,
+        "booked": "2026-01-07",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 22,
+        "booked": "2026-01-08",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 23,
+        "booked": "2026-01-08",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 24,
+        "booked": "2026-01-09",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 25,
+        "booked": "2026-01-09",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 26,
+        "booked": "2026-01-10",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 27,
+        "booked": "2026-01-10",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 28,
+        "booked": "2026-01-11",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 29,
+        "booked": "2026-01-11",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 30,
+        "booked": "2026-01-12",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 31,
+        "booked": "2026-01-12",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 32,
+        "booked": "2026-01-13",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 33,
+        "booked": "2026-01-13",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 34,
+        "booked": "2026-01-14",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 35,
+        "booked": "2026-01-14",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 36,
+        "booked": "2026-01-15",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 37,
+        "booked": "2026-01-15",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 38,
+        "booked": "2026-01-16",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 39,
+        "booked": "2026-01-16",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 40,
+        "booked": "2026-01-17",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 41,
+        "booked": "2026-01-17",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 42,
+        "booked": "2026-01-18",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 43,
+        "booked": "2026-01-18",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 44,
+        "booked": "2026-01-19",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 45,
+        "booked": "2026-01-19",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 46,
+        "booked": "2026-01-20",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 47,
+        "booked": "2026-01-20",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 48,
+        "booked": "2026-01-21",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 49,
+        "booked": "2026-01-21",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 50,
+        "booked": "2026-01-22",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 51,
+        "booked": "2026-01-22",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 52,
+        "booked": "2026-01-23",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 53,
+        "booked": "2026-01-23",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 54,
+        "booked": "2026-01-24",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 55,
+        "booked": "2026-01-24",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 56,
+        "booked": "2026-01-25",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 57,
+        "booked": "2026-01-25",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 58,
+        "booked": "2026-01-26",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 59,
+        "booked": "2026-01-26",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 60,
+        "booked": "2026-01-27",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 61,
+        "booked": "2026-01-27",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 62,
+        "booked": "2026-01-28",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 63,
+        "booked": "2026-01-28",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 64,
+        "booked": "2026-01-29",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 65,
+        "booked": "2026-01-29",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 66,
+        "booked": "2026-01-30",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 67,
+        "booked": "2026-01-30",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 68,
+        "booked": "2026-01-31",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 69,
+        "booked": "2026-01-31",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 70,
+        "booked": "2026-02-01",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 71,
+        "booked": "2026-02-01",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_INTEREST_PAID",
+        "dr": "3470000000046",
+        "cr": "1010000000015",
+        "amount": "1.55"
+      },
+      {
+        "id": 72,
+        "booked": "2026-02-01",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 73,
+        "booked": "2026-02-01",
+        "ref": "L-ANN",
+        "event": "LOAN_INTEREST_DUE",
+        "dr": "2470000000085",
+        "cr": "7327000000025",
+        "amount": "12.00"
+      },
+      {
+        "id": 74,
+        "booked": "2026-02-01",
+        "ref": "L-ANN",
+        "event": "LOAN_INTEREST_PAID",
+        "dr": "1010000000015",
+        "cr": "2470000000085",
+        "amount": "12.00"
+      },
+      {
+        "id": 75,
+        "booked": "2026-02-01",
+        "ref": "L-ANN",
+        "event": "LOAN_PRINCIPAL_PAID",
+        "dr": "1010000000015",
+        "cr": "2400000000075",
+        "amount": "396.03"
+      },
+      {
+        "id": 76,
+        "booked": "2026-02-01",
+        "ref": "L-ANN",
+        "event": "LOAN_PRINCIPAL_TO_FUND",
+        "dr": "2400000000075",
+        "cr": "7327000000025",
+        "amount": "396.03"
+      },
+      {
+        "id": 77,
+        "booked": "2026-02-01",
+        "ref": "L-END",
+        "event": "LOAN_INTEREST_DUE",
+        "dr": "2470000000108",
+        "cr": "7327000000025",
+        "amount": "18.00"
+      },
+      {
+        "id": 78,
+        "booked": "2026-02-01",
+        "ref": "L-END",
+        "event": "LOAN_INTEREST_PAID",
+        "dr": "1010000000015",
+        "cr": "2470000000108",
+        "amount": "18.00"
+      },
+      {
+        "id": 79,
+        "booked": "2026-02-02",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 80,
+        "booked": "2026-02-02",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 81,
+        "booked": "2026-02-03",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 82,
+        "booked": "2026-02-03",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 83,
+        "booked": "2026-02-04",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 84,
+        "booked": "2026-02-04",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 85,
+        "booked": "2026-02-05",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 86,
+        "booked": "2026-02-05",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 87,
+        "booked": "2026-02-06",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 88,
+        "booked": "2026-02-06",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 89,
+        "booked": "2026-02-07",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 90,
+        "booked": "2026-02-07",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 91,
+        "booked": "2026-02-08",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 92,
+        "booked": "2026-02-08",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 93,
+        "booked": "2026-02-09",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 94,
+        "booked": "2026-02-09",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 95,
+        "booked": "2026-02-10",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 96,
+        "booked": "2026-02-10",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 97,
+        "booked": "2026-02-11",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 98,
+        "booked": "2026-02-11",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 99,
+        "booked": "2026-02-12",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 100,
+        "booked": "2026-02-12",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 101,
+        "booked": "2026-02-13",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 102,
+        "booked": "2026-02-13",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 103,
+        "booked": "2026-02-14",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 104,
+        "booked": "2026-02-14",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 105,
+        "booked": "2026-02-15",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 106,
+        "booked": "2026-02-15",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 107,
+        "booked": "2026-02-16",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 108,
+        "booked": "2026-02-16",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 109,
+        "booked": "2026-02-17",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 110,
+        "booked": "2026-02-17",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 111,
+        "booked": "2026-02-18",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 112,
+        "booked": "2026-02-18",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 113,
+        "booked": "2026-02-19",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 114,
+        "booked": "2026-02-19",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 115,
+        "booked": "2026-02-20",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 116,
+        "booked": "2026-02-20",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 117,
+        "booked": "2026-02-21",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 118,
+        "booked": "2026-02-21",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 119,
+        "booked": "2026-02-22",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 120,
+        "booked": "2026-02-22",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 121,
+        "booked": "2026-02-23",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 122,
+        "booked": "2026-02-23",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 123,
+        "booked": "2026-02-24",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 124,
+        "booked": "2026-02-24",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 125,
+        "booked": "2026-02-25",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 126,
+        "booked": "2026-02-25",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 127,
+        "booked": "2026-02-26",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 128,
+        "booked": "2026-02-26",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 129,
+        "booked": "2026-02-27",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 130,
+        "booked": "2026-02-27",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 131,
+        "booked": "2026-02-28",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 132,
+        "booked": "2026-02-28",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 133,
+        "booked": "2026-03-01",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 134,
+        "booked": "2026-03-01",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_INTEREST_PAID",
+        "dr": "3470000000046",
+        "cr": "1010000000015",
+        "amount": "1.40"
+      },
+      {
+        "id": 135,
+        "booked": "2026-03-01",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 136,
+        "booked": "2026-03-01",
+        "ref": "L-ANN",
+        "event": "LOAN_INTEREST_DUE",
+        "dr": "2470000000085",
+        "cr": "7327000000025",
+        "amount": "8.04"
+      },
+      {
+        "id": 137,
+        "booked": "2026-03-01",
+        "ref": "L-ANN",
+        "event": "LOAN_INTEREST_PAID",
+        "dr": "1010000000015",
+        "cr": "2470000000085",
+        "amount": "8.04"
+      },
+      {
+        "id": 138,
+        "booked": "2026-03-01",
+        "ref": "L-ANN",
+        "event": "LOAN_PRINCIPAL_PAID",
+        "dr": "1010000000015",
+        "cr": "2400000000075",
+        "amount": "399.99"
+      },
+      {
+        "id": 139,
+        "booked": "2026-03-01",
+        "ref": "L-ANN",
+        "event": "LOAN_PRINCIPAL_TO_FUND",
+        "dr": "2400000000075",
+        "cr": "7327000000025",
+        "amount": "399.99"
+      },
+      {
+        "id": 140,
+        "booked": "2026-03-01",
+        "ref": "L-END",
+        "event": "LOAN_INTEREST_DUE",
+        "dr": "2470000000108",
+        "cr": "7327000000025",
+        "amount": "18.00"
+      },
+      {
+        "id": 141,
+        "booked": "2026-03-01",
+        "ref": "L-END",
+        "event": "LOAN_INTEREST_PAID",
+        "dr": "1010000000015",
+        "cr": "2470000000108",
+        "amount": "18.00"
+      },
+      {
+        "id": 142,
+        "booked": "2026-03-02",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 143,
+        "booked": "2026-03-02",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 144,
+        "booked": "2026-03-03",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 145,
+        "booked": "2026-03-03",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 146,
+        "booked": "2026-03-04",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 147,
+        "booked": "2026-03-04",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 148,
+        "booked": "2026-03-05",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 149,
+        "booked": "2026-03-05",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 150,
+        "booked": "2026-03-06",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 151,
+        "booked": "2026-03-06",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 152,
+        "booked": "2026-03-07",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 153,
+        "booked": "2026-03-07",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 154,
+        "booked": "2026-03-08",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 155,
+        "booked": "2026-03-08",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 156,
+        "booked": "2026-03-09",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 157,
+        "booked": "2026-03-09",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 158,
+        "booked": "2026-03-10",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 159,
+        "booked": "2026-03-10",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 160,
+        "booked": "2026-03-11",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 161,
+        "booked": "2026-03-11",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 162,
+        "booked": "2026-03-12",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 163,
+        "booked": "2026-03-12",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 164,
+        "booked": "2026-03-13",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 165,
+        "booked": "2026-03-13",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 166,
+        "booked": "2026-03-14",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 167,
+        "booked": "2026-03-14",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 168,
+        "booked": "2026-03-15",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 169,
+        "booked": "2026-03-15",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 170,
+        "booked": "2026-03-16",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 171,
+        "booked": "2026-03-16",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 172,
+        "booked": "2026-03-17",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 173,
+        "booked": "2026-03-17",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 174,
+        "booked": "2026-03-18",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 175,
+        "booked": "2026-03-18",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 176,
+        "booked": "2026-03-19",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 177,
+        "booked": "2026-03-19",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 178,
+        "booked": "2026-03-20",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 179,
+        "booked": "2026-03-20",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 180,
+        "booked": "2026-03-21",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 181,
+        "booked": "2026-03-21",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 182,
+        "booked": "2026-03-22",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 183,
+        "booked": "2026-03-22",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 184,
+        "booked": "2026-03-23",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 185,
+        "booked": "2026-03-23",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 186,
+        "booked": "2026-03-24",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 187,
+        "booked": "2026-03-24",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 188,
+        "booked": "2026-03-25",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 189,
+        "booked": "2026-03-25",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 190,
+        "booked": "2026-03-26",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 191,
+        "booked": "2026-03-26",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 192,
+        "booked": "2026-03-27",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 193,
+        "booked": "2026-03-27",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 194,
+        "booked": "2026-03-28",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 195,
+        "booked": "2026-03-28",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 196,
+        "booked": "2026-03-29",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 197,
+        "booked": "2026-03-29",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 198,
+        "booked": "2026-03-30",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 199,
+        "booked": "2026-03-30",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 200,
+        "booked": "2026-03-31",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 201,
+        "booked": "2026-03-31",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 202,
+        "booked": "2026-04-01",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3470000000046",
+        "amount": "0.05"
+      },
+      {
+        "id": 203,
+        "booked": "2026-04-01",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_INTEREST_PAID",
+        "dr": "3470000000046",
+        "cr": "1010000000015",
+        "amount": "1.55"
+      },
+      {
+        "id": 204,
+        "booked": "2026-04-01",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_RELEASE",
+        "dr": "7327000000025",
+        "cr": "3404000000034",
+        "amount": "3650.00"
+      },
+      {
+        "id": 205,
+        "booked": "2026-04-01",
+        "ref": "D-DEMAND",
+        "event": "DEPOSIT_RETURN",
+        "dr": "3404000000034",
+        "cr": "1010000000015",
+        "amount": "3650.00"
+      },
+      {
+        "id": 206,
+        "booked": "2026-04-01",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_ACCRUAL",
+        "dr": "7327000000025",
+        "cr": "3471000000067",
+        "amount": "0.65"
+      },
+      {
+        "id": 207,
+        "booked": "2026-04-01",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_INTEREST_PAID",
+        "dr": "3471000000067",
+        "cr": "1010000000015",
+        "amount": "58.50"
+      },
+      {
+        "id": 208,
+        "booked": "2026-04-01",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_RELEASE",
+        "dr": "7327000000025",
+        "cr": "3414000000057",
+        "amount": "3650.00"
+      },
+      {
+        "id": 209,
+        "booked": "2026-04-01",
+        "ref": "D-TERM",
+        "event": "DEPOSIT_RETURN",
+        "dr": "3414000000057",
+        "cr": "1010000000015",
+        "amount": "3650.00"
+      },
+      {
+        "id": 210,
+        "booked": "2026-04-01",
+        "ref": "L-ANN",
+        "event": "LOAN_INTEREST_DUE",
+        "dr": "2470000000085",
+        "cr": "7327000000025",
+        "amount": "4.04"
+      },
+      {
+        "id": 211,
+        "booked": "2026-04-01",
+        "ref": "L-ANN",
+        "event": "LOAN_INTEREST_PAID",
+        "dr": "1010000000015",
+        "cr": "2470000000085",
+        "amount": "4.04"
+      },
+      {
+        "id": 212,
+        "booked": "2026-04-01",
+        "ref": "L-ANN",
+        "event": "FINAL_CASH_DISBURSEMENT",
+        "dr": "2400000000075",
+        "cr": "1010000000015",
+        "amount": "1125.00"
+      },
+      {
+        "id": 213,
+        "booked": "2026-04-01",
+        "ref": "L-ANN",
+        "event": "LOAN_PRINCIPAL_PAID",
+        "dr": "1010000000015",
+        "cr": "2400000000075",
+        "amount": "403.98"
+      },
+      {
+        "id": 214,
+        "booked": "2026-04-01",
+        "ref": "L-ANN",
+        "event": "LOAN_PRINCIPAL_TO_FUND",
+        "dr": "2400000000075",
+        "cr": "7327000000025",
+        "amount": "403.98"
+      },
+      {
+        "id": 215,
+        "booked": "2026-04-01",
+        "ref": "L-END",
+        "event": "LOAN_INTEREST_DUE",
+        "dr": "2470000000108",
+        "cr": "7327000000025",
+        "amount": "18.00"
+      },
+      {
+        "id": 216,
+        "booked": "2026-04-01",
+        "ref": "L-END",
+        "event": "LOAN_INTEREST_PAID",
+        "dr": "1010000000015",
+        "cr": "2470000000108",
+        "amount": "18.00"
+      },
+      {
+        "id": 217,
+        "booked": "2026-04-01",
+        "ref": "L-END",
+        "event": "LOAN_PRINCIPAL_PAID",
+        "dr": "1010000000015",
+        "cr": "2400000000099",
+        "amount": "1200.00"
+      },
+      {
+        "id": 218,
+        "booked": "2026-04-01",
+        "ref": "L-END",
+        "event": "LOAN_PRINCIPAL_TO_FUND",
+        "dr": "2400000000099",
+        "cr": "7327000000025",
+        "amount": "1200.00"
+      }
+    ]
+  },
+  "turnover": "100000039082.16"
+}
